@@ -1,0 +1,40 @@
+{
+  "blendblocks": {},
+  "pbs": {
+    "lambert3": {
+      "diffuse": {
+        "texture": "arm_Base_color.png",
+        "value": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "emissive": {
+        "lightmap": false,
+        "texture": "arm_Emissive.png",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "metalness": {
+        "texture": "arm_Metallic.png",
+        "value": 0.0
+      },
+      "roughness": {
+        "value": 0.5527864098548889
+      },
+      "specular": {
+        "value": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "two_sided": true,
+      "workflow": "metallic"
+    }
+  }
+}
